@@ -1,0 +1,11 @@
+What are the different sendKeys available in Actions class and how it differ from normal element.sendKeys()?
+There are two types of SendKeys used in action class. They are
+sendKeys(CharSequence... keysToSend)
+sendKeys(WebElement target, CharSequence... keysToSend)
+Compared to element.sendKeys(),It supports Keyboard level, Supports shortcut and can send keys without element.
+
+How can we dragAndDrop without specifying the target element?
+dragAndDropBy(WebElement source, int xOffset, int yOffset) - It helps dragging the source element by a specified offset in X and Y direcetion.
+
+What are the other way to drag and drop an element without using inbuilt method?
+Actions like clickAndHold(), moveToElement(),release() and perform() can be used to drag and drop.
